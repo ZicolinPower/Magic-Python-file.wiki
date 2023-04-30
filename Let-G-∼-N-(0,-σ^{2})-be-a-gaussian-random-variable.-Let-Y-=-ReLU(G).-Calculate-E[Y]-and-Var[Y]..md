@@ -10,7 +10,9 @@ To calculate the expected value of $Y$, we can use the definition of the ReLU fu
 
 \begin{align*}
 E[Y] &= E[\max(0,G)] \\
+
 &= \int_{-\infty}^0 0 \cdot \frac{1}{\sqrt{2\pi}\sigma} e^{-\frac{g^2}{2\sigma^2}} dg + \int_0^\infty g \cdot \frac{1}{\sqrt{2\pi}\sigma} e^{-\frac{g^2}{2\sigma^2}} dg \\
+
 &= \frac{1}{\sqrt{2\pi}\sigma} \int_0^\infty g e^{-\frac{g^2}{2\sigma^2}} dg \\
 \end{align*}
 
@@ -52,7 +54,9 @@ To calculate the variance of $Y$, we can use the formula for the variance of a t
 
 \begin{align*}
 \text{Var}[Y] &= E[G^2 | G > 0] - E[G | G > 0]^2 \\
+
 &= \int_0^\infty g^2 \frac{1}{\sqrt{2\pi}\sigma} e^{-\frac{g^2}{2\sigma^2}} dg - \left(\int_0^\infty g \frac{1}{\sqrt{2\pi}\sigma} e^{-\frac{g^2}{2\sigma^2}} dg\right)^2 \\
+
 &= \frac{1}{\sqrt{2\pi}\sigma} \int_0^\infty g^2 e^{-\frac{g^2}{2\sigma^2}} dg - \frac{1}{2\pi\sigma^2} \left(\int_0^\infty g e^{-\frac{g^2}{2\sigma^2}} dg\right)^2 \\
 \end{align*}
 
@@ -87,6 +91,7 @@ So the value of the integral is $\frac{\sigma^{3}\sqrt{\pi}}{\sqrt{2}}$.
 
 \begin{align*}
 \frac{1}{\sqrt{2\pi}\sigma} \int_{0}^{\infty} x^{2} e^{-\frac{x^{2}}{2\sigma^{2}}} dx &= \frac{1}{\sqrt{2\pi}\sigma} \frac{\sigma^{3}\sqrt{\pi}}{\sqrt{2}}\\
+
 &= \frac{\sigma^{2}}{2}
 \end{align*}
 
@@ -97,6 +102,7 @@ So the value of the integral is $\frac{\sigma^{3}\sqrt{\pi}}{\sqrt{2}}$.
 \begin{align*}
 \text{Var}[Y] &= \frac{\sigma^{2}}{2} - \frac{\sigma^2}{2\pi} \left(\int_0^\infty u e^{-\frac{u^2}{2}} du\right)^2 \\
 &= \frac{\sigma^{2}}{2} - \frac{\sigma^{2}}{2\pi} \\
+
 &= \frac{\sigma^{2}(\pi - 1)}{2\pi}
 \end{align*}
 

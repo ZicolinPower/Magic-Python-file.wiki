@@ -79,19 +79,16 @@ So that,
 ### Question d:
 
 \begin{align*}
-\frac{\partial }{\partial w_i}C_{cross}(f(x),\bar{y})&=
-\frac{\partial C_{cross}}{\partial f(x)} \times
-\frac{\partial f(x)}{\partial w_i}  \\
-\frac{\partial C_{cross}}{\partial f(x)} &=
-\frac{\partial}{\partial f(x)} \left\lbrace \bar{y} ln(f(x))+(1-\bar{y}ln(1-f(x)))\right\rbrace  \\
+\frac{\partial }{\partial w_i}C_{cross}(f(x),\bar{y})&= \frac{\partial C_{cross}}{\partial f(x)} \times \frac{\partial f(x)}{\partial w_i}  \\
+
+\frac{\partial C_{cross}}{\partial f(x)} &=\frac{\partial}{\partial f(x)} \left\lbrace \bar{y} ln(f(x))+(1-\bar{y}ln(1-f(x)))\right\rbrace  \\
 &= \frac{\bar{y}}{f}-\frac{1-\bar{y}}{1-f} \\
-\frac{\partial f(x)}{\partial w_i} &= f^{'}(w^T \cdot x +b )=\begin{cases} x_i \ \ w^T \cdot x +b  \geq 0 \\
-0 \ \ w^T \cdot x +b < 0 
+
+\frac{\partial f(x)}{\partial w_i} &= f^{'}(w^T \cdot x +b )=\begin{cases} x_i \ \ w^T \cdot x +b  \geq 0 \\ 0 \ \ w^T \cdot x +b < 0 
 \end{cases}\\
+
 \frac{\partial }{\partial w_i}C_{cross}(f(x),\bar{y})&=\begin{cases} x_i \frac{\bar{y}}{f}-x_i \frac{(1-\bar{y})}{1-f}
- & w^T \cdot x +b  \geq 0 \\
-0 & w^T \cdot x +b < 0 
-\end{cases}\\
+ & w^T \cdot x +b  \geq 0 \\ 0 & w^T \cdot x +b < 0 \end{cases}\\
 \end{align*}
 
 Most definitely, there would be a problem, If there exist,

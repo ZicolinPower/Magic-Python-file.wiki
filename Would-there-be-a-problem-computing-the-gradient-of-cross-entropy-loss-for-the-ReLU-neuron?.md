@@ -26,49 +26,53 @@ $$g(x) = S(w^{T}x + b)$$
 Then,
 
 \begin{align*}
-g^{'}(x)&=g(x)(1-g(x))\\
-f^{'}(x)&=\begin{cases} 1 \ \ x  \geq 0 \\
+g^{'}(x)&=g(x)(1-g(x))\
+f^{'}(x)&=\begin{cases} 1 \ \ x  \geq 0 \
 0 \ \ x < 0 
 \end{cases}
 \end{align*}
 
 So that,
 \begin{align*}
-\frac{\partial }{\partial w_i}C_{sq}(g(x),\bar{y})&=\frac{\partial C_{sq}}{\partial g(x)} \times\frac{\partial g(x)}{\partial w_i}  \\
-\frac{\partial C_{sq}}{\partial g(x)}&=\frac{\partial}{\partial g(x)} (g(x)- \bar{x})^2 \\
-&= 2(g(x)- \bar{y}) \\
+\frac{\partial }{\partial w_i}C_{sq}(g(x),\bar{y})&=\frac{\partial C_{sq}}{\partial g(x)} \times\frac{\partial g(x)}{\partial w_i}  \
+\frac{\partial C_{sq}}{\partial g(x)}&=\frac{\partial}{\partial g(x)} (g(x)- \bar{x})^2 \
+&= 2(g(x)- \bar{y}) \
 
-\frac{\partial g(x)}{\partial w_i} &= g^{'}(x)=g(x)(1-g(x))\\
+\frac{\partial g(x)}{\partial w_i} &= g^{'}(x)=g(x)(1-g(x))\
 
-\frac{\partial }{\partial w_i}C_{sq}(g(x),\bar{y})&=2(g(x)- \bar{y})g(x)(1-g(x))\\
+\frac{\partial }{\partial w_i}C_{sq}(g(x),\bar{y})&=2(g(x)- \bar{y})g(x)(1-g(x))\
 \end{align*}
 
 
 ### Question b:
 
 \begin{align*}
-\frac{\partial }{\partial w_i}C_{cross}(g(x),\bar{y})&= \frac{\partial C_{cross}}{\partial g(x)} \times \frac{\partial g(x)}{\partial w_i}  \\
+\frac{\partial }{\partial w_i}C_{cross}(g(x),\bar{y})&= \frac{\partial C_{cross}}{\partial g(x)} \times \frac{\partial g(x)}{\partial w_i}  \
 
-\frac{\partial C_{cross}}{\partial g(x)} &=\frac{\partial}{\partial g(x)} \left\lbrace \bar{y} ln(g(x))+(1-\bar{y}ln(1-g(x)))\right\rbrace  \\
-&= \frac{\bar{y}}{ln(g)}-\frac{(1-\bar{y})}{ln(1-g)} \\
+\frac{\partial C_{cross}}{\partial g(x)} &=\frac{\partial}{\partial g(x)} \left\lbrace \bar{y} ln(g(x))+(1-\bar{y}ln(1-g(x)))\right\rbrace  \
 
-\frac{\partial g(x)}{\partial w_i} &= g^{'}(x)= g(x)(1-g(x))\\
+&= \frac{\bar{y}}{ln(g)}-\frac{(1-\bar{y})}{ln(1-g)} \
 
-\frac{\partial }{\partial w_i}C_{cross}(g(x),\bar{y})&=(\frac{\bar{y}}{ln(g)}-\frac{(1-\bar{y})}{ln(1-g)})g(1-g)\\
+\frac{\partial g(x)}{\partial w_i} &= g^{'}(x)= g(x)(1-g(x))\
+
+
+\frac{\partial }{\partial w_i}C_{cross}(g(x),\bar{y})&=(\frac{\bar{y}}{ln(g)}-\frac{(1-\bar{y})}{ln(1-g)})g(1-g)\
 \end{align*}
 
 
 ### Question c:
 
 \begin{align*}
-\frac{\partial }{\partial w_i}C_{sq}(f(x),\bar{y})&=\frac{\partial C_{sq}}{\partial f(x)} \times \frac{\partial f(x)}{\partial w_i}  \\
-\frac{\partial C_{sq}}{\partial f(x)}&=\frac{\partial}{\partial f(x)} (f(x)- \bar{x})^2 \\
- &= 2(f(x)- \bar{y}) \\
-\frac{\partial f(x)}{\partial w_i} &= f^{'}(x)=\begin{cases} 1 \ \ w^T \cdot x +b  \geq 0 \\ 0 \ \ w^T \cdot x +b < 0 
-\end{cases}\\
-\frac{\partial }{\partial w_i}C_{sq}(f(x),\bar{y})&=\begin{cases} 2(f(x)- \bar{y}) & w^T \cdot x +b  \geq 0 \\
-0 & w^T \cdot x +b < 0 
-\end{cases}\\
+\frac{\partial }{\partial w_i}C_{sq}(f(x),\bar{y})&=\frac{\partial C_{sq}}{\partial f(x)} \times \frac{\partial f(x)}{\partial w_i}  \
+
+\frac{\partial C_{sq}}{\partial f(x)}&=\frac{\partial}{\partial f(x)} (f(x)- \bar{x})^2 \
+
+ &= 2(f(x)- \bar{y}) \
+
+\frac{\partial f(x)}{\partial w_i} &= f^{'}(x)=\begin{cases} 1 \ \ w^T \cdot x +b  \geq 0 \\ 0 \ \ w^T \cdot x +b < 0 \end{cases}\
+
+\frac{\partial }{\partial w_i}C_{sq}(f(x),\bar{y})&=\begin{cases} 2(f(x)- \bar{y}) & w^T \cdot x +b  \geq 0 \
+0 & w^T \cdot x +b < 0 \end{cases}\\
 \end{align*}
 
 

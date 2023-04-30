@@ -1,4 +1,4 @@
-Exercise 
+# Exercise 
 Consider two neurons $f(x) = ReLU(w^{T}x + b)$ and $g(x) = S(w^{T}x + b)$. Let $x ∈ \mathbb{R}^{d}$ and $0 ≤ y ≤ 1$.
 Let $C_{sq}(y, \bar{y}) = (y − \bar{y})^{2}$ and $C_{cross}(y, \bar{y}) = \bar{y}ln (y) + (1 − \bar{y})ln(1 − y)$ be respectively the square loss and cross-entropy loss.
 
@@ -12,9 +12,9 @@ c) $\frac{\partial}{\partial_{wi}} C_{sq}(f(x), \bar{y})$.
 
 d) Would there be a problem computing the gradient of cross-entropy loss for the ReLU neuron?
 
-## Solution
+# Solution
 
-#Question a:
+### Question a:
 
 Given that, 
 $$f(x) = ReLU(w^{T}x + b)$$
@@ -44,7 +44,7 @@ So that,
 \end{align*}
 
 
-# Question b:
+### Question b:
 
 \begin{align*}
 \frac{\partial }{\partial w_i}C_{cross}(g(x),\bar{y})&= \frac{\partial C_{cross}}{\partial g(x)} \times \frac{\partial g(x)}{\partial w_i}  \\
@@ -58,7 +58,7 @@ So that,
 \end{align*}
 
 
-#Question c:
+### Question c:
 
 \begin{align*}
 \frac{\partial }{\partial w_i}C_{sq}(f(x),\bar{y})&=\frac{\partial C_{sq}}{\partial f(x)} \times \frac{\partial f(x)}{\partial w_i}  \\
@@ -72,7 +72,7 @@ So that,
 \end{align*}
 
 
-#Question d:
+### Question d:
 
 \begin{align*}
 \frac{\partial }{\partial w_i}C_{cross}(f(x),\bar{y})&=
